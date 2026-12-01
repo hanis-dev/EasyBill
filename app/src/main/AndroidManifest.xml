@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:allowBackup="false" android:icon="@drawable/ic_easybill"
+        android:roundIcon="@drawable/ic_easybill" android:label="@string/app_name"
+        android:supportsRtl="true" android:theme="@style/Theme.EasyBill">
+        <activity android:name=".AboutActivity" android:exported="false" android:label="About EasyBill" />
+        <activity android:name=".DetailActivity" android:exported="false" android:label="Bill Details" />
+        <activity android:name=".HistoryActivity" android:exported="false" android:label="Saved Bills" />
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Monthly electricity bill"
+            android:textSize="24sp"
+            android:textColor="#172923"
+            android:layout_marginBottom="12dp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose a month, enter 1–1000 kWh and select a rebate. Calculate first, then save your bill."
+            android:textSize="16sp"
+            android:textColor="#172923"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Month"
+            android:textSize="16sp"
+            android:textColor="#172923"
+            android:layout_marginBottom="12dp"
+            android:labelFor="@id/monthSpinner"/>
+
+        <Spinner
+            android:id="@+id/monthSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:saveEnabled="false"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity used (kWh)"
+            android:textSize="16sp"
+            android:textColor="#172923"
+            android:layout_marginBottom="12dp"
+            android:labelFor="@id/unitsInput"/>
+
+        <EditText
+            android:id="@+id/unitsInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:inputType="numberDecimal"
+            android:hint="Example: 250"
+            android:singleLine="true"
+            android:maxLength="12"
+            android:saveEnabled="false"
+            android:imeOptions="actionDone" />
+
+        <TextView
+            android:id="@+id/rebateLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rebate: 0.0%"
+            android:textSize="16sp"
+            android:textColor="#172923"
+            android:layout_marginBottom="12dp"
+            android:layout_marginTop="16dp"
+            android:labelFor="@id/rebateSlider"/>
+
+        <SeekBar
+            android:id="@+id/rebateSlider"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:max="50"
+            android:progress="0"
+            android:saveEnabled="false"
+            android:contentDescription="Rebate percentage from zero to five in steps of zero point one" />
+
+        <Button
+            android:id="@+id/calculateButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:layout_marginTop="8dp"
+            android:text="Calculate"
+            android:textAllCaps="false"
+            android:backgroundTint="#176B5B"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/totalLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total charges: --"
+            android:textSize="18sp"
+            android:textColor="#172923"
+            android:layout_marginBottom="12dp"
+            android:layout_marginTop="24dp"
+            android:accessibilityLiveRegion="polite"/>
+
+        <TextView
+            android:id="@+id/finalLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Final cost: --"
+            android:textSize="22sp"
+            android:textColor="#172923"
+            android:layout_marginBottom="12dp"
+            android:textStyle="bold"
+            android:accessibilityLiveRegion="polite"/>
+
+        <Button
+            android:id="@+id/saveButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:layout_marginTop="8dp"
+            android:text="Save Bill"
+            android:textAllCaps="false"
+            android:backgroundTint="#176B5B"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/historyButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:layout_marginTop="8dp"
+            android:text="Saved Bills"
+            android:textAllCaps="false"
+            android:backgroundTint="#EBF2EF"
+            android:textColor="#172923" />
+
+        <Button
+            android:id="@+id/aboutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:layout_marginTop="8dp"
+            android:text="About"
+            android:textAllCaps="false"
+            android:backgroundTint="#EBF2EF"
+            android:textColor="#172923" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Uses assignment rates. Results are displayed to two decimal places."
+            android:textSize="14sp"
+            android:textColor="#172923"
+            android:layout_marginBottom="12dp"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
