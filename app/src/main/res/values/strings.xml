@@ -3,7 +3,7 @@
     <string name="app_name">EasyBill</string>
     <string name="student_details">Full name: Muhammad Hanis Bin Zahari\n\nStudent ID: 2024231064\n\nCourse: ICT602 - Mobile Technology and Development</string>
     <string name="copyright">Copyright © 2026 Muhammad Hanis Bin Zahari. All rights reserved.</string>
-    <string name="github_url">https://github.com/YOUR_USERNAME/EasyBill</string>
+    <string name="github_url">https://github.com/hanis-dev/EasyBill.git</string>
     <string name="instructions">How to use EasyBill\n\n1. Choose a month from Jan to Dec.\n\n2. Enter electricity usage from 1 to 1000 kWh. Decimal values are allowed.\n\n3. Move the rebate slider to select 0% to 5%, in 0.1% steps.\n\n4. Tap Calculate to view total charges and the final cost on the same page.\n\n5. Tap Save Bill to store the inputs and results on this device.\n\n6. Open Saved Bills and tap a month to view its details. Bills are sorted Jan to Dec. More than one record per month is allowed.\n\n7. Tap Edit, change the inputs, then tap Save Changes to recalculate and update.\n\n8. Tap Delete and confirm to remove a bill, or Cancel to keep it.\n\n9. Tap the website link below to open the project website. Internet is needed only for that link.\n\nThe calculator uses the assignment rates and is an estimate, not an official electricity bill.</string>
     <string-array name="month_options">
         <item>Select month</item><item>Jan</item><item>Feb</item><item>Mar</item><item>Apr</item>
